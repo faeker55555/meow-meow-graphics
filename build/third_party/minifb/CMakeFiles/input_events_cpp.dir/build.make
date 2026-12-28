@@ -76,15 +76,15 @@ third_party/minifb/CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp
 third_party/minifb/CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.o: /home/artem/silly_stuff/third_party/minifb/examples/input_events_cpp.cpp
 third_party/minifb/CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.o: third_party/minifb/CMakeFiles/input_events_cpp.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object third_party/minifb/CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.o"
-	cd /home/artem/silly_stuff/build/third_party/minifb && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT third_party/minifb/CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.o -MF CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.o.d -o CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.o -c /home/artem/silly_stuff/third_party/minifb/examples/input_events_cpp.cpp
+	cd /home/artem/silly_stuff/build/third_party/minifb && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT third_party/minifb/CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.o -MF CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.o.d -o CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.o -c /home/artem/silly_stuff/third_party/minifb/examples/input_events_cpp.cpp
 
 third_party/minifb/CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.i"
-	cd /home/artem/silly_stuff/build/third_party/minifb && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/artem/silly_stuff/third_party/minifb/examples/input_events_cpp.cpp > CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.i
+	cd /home/artem/silly_stuff/build/third_party/minifb && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/artem/silly_stuff/third_party/minifb/examples/input_events_cpp.cpp > CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.i
 
 third_party/minifb/CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.s"
-	cd /home/artem/silly_stuff/build/third_party/minifb && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/artem/silly_stuff/third_party/minifb/examples/input_events_cpp.cpp -o CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.s
+	cd /home/artem/silly_stuff/build/third_party/minifb && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/artem/silly_stuff/third_party/minifb/examples/input_events_cpp.cpp -o CMakeFiles/input_events_cpp.dir/examples/input_events_cpp.cpp.s
 
 # Object files for target input_events_cpp
 input_events_cpp_OBJECTS = \

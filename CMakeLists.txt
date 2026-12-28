@@ -13,6 +13,6 @@ add_subdirectory(third_party/minifb)
 
 add_executable(silly_things main.cpp)
 
-# 4. Линкуем minifb и прокидываем заголовочные файлы
 target_link_libraries(silly_things PRIVATE minifb)
+
 

@@ -5,12 +5,12 @@
 #include "primitives.hpp"
 #include "text_rendering.hpp"
 
-int WIDTH = 800;
-int HEIGHT = 600;
+int WIDTH = 1920/2;
+int HEIGHT = 1080/2;
 
 void on_resize(struct mfb_window *window, int width, int height){
-    WIDTH = width;
-    HEIGHT = height;
+    WIDTH = 1920/2;
+    HEIGHT = 1080/2;
 }
 
 int main() {
@@ -22,7 +22,8 @@ int main() {
 
     std::vector<uint32_t> draw_buffer(WIDTH * HEIGHT);
     uint64_t frame_counter = 0;
-    Frame current_frame(HEIGHT,WIDTH);
+    Frame current_frame(HEIGHT, WIDTH);
+    Frame intermid(HEIGHT, WIDTH);
 
     while (true) {
         auto start = std::chrono::steady_clock::now();
@@ -37,16 +38,17 @@ int main() {
                 uint8_t a = 255;
                 Fragment out = {vec4((float)(r),(float)(g),(float)(b),(float)(a)), 1};
                 
-                current_frame.pixels[y * WIDTH + x] = out;
-                
+                current_frame.pixels[y * WIDTH + x] = out;   
             }
         }
-
-        draw_string_at("FAEK OS, VERSION 0.1 FRAME: " + std::to_string(static_cast<int>(frame_counter)), 100, 108, &current_frame);
-
+        
+        //Frame text = get_string_frame("TEST:" + std::to_string(static_cast<int>(frame_counter)));
+        //Frame text = get_string_frame("POBEDA");
+        //nearest_frame_interp(text, &intermid, 0.25f, 0.25f);
+        //overlay_frame(intermid, &current_frame, 0, 0);
+        draw_string("SMALL WHITE TEXT", &intermid, &current_frame, 2.0f, 0, 0);
+        draw_string("I AM RED AND ALSO BIGGER", &intermid, &current_frame, 4.0f, 0, 16,FRAGMENT_RED);
         auto end = std::chrono::steady_clock::now();
-
-        draw_string_at("MS: " + std::to_string(static_cast<int>(std::chrono::duration_cast<std::chrono::milliseconds>(end-start).count())), 100, 116, &current_frame);
 
 
         from_frame(current_frame, &draw_buffer);
