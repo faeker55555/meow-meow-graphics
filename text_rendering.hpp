@@ -29,7 +29,7 @@ void draw_char_at(char c, int x_at, int y_at, Frame* f, Fragment col = FRAGMENT_
 
 void draw_string(std::string s, Frame* intermid, Frame* f, float scale = 1.0f, int at_x = 0, int at_y = 0, Fragment col = FRAGMENT_WHITE){
     Frame text = get_string_frame(s, col);
-    nearest_frame_interp(text, intermid, 0.00416666667f*s.length()*scale, 0.00740740741f*scale);
+    nearest_frame_interp(text, intermid, (0.008)*s.length()*scale, 0.014f*scale);
     overlay_frame(*intermid, f, at_x, at_y);
 }
 

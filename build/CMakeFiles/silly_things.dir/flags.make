@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/g++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/artem/silly_stuff/third_party/minifb/include -I/home/artem/silly_stuff/build/third_party/minifb/generated
+CXX_INCLUDES = -I/home/artem/silly_stuff/third_party/minifb/include -I/home/artem/silly_stuff/build/third_party/minifb/generated -I/home/artem/silly_stuff/third_party/stb
 
 CXX_FLAGS = -O3 -DNDEBUG -std=gnu++17
 

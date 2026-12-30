@@ -97,6 +97,7 @@ silly_things: CMakeFiles/silly_things.dir/main.cpp.o
 silly_things: CMakeFiles/silly_things.dir/build.make
 silly_things: CMakeFiles/silly_things.dir/compiler_depend.ts
 silly_things: third_party/minifb/libminifb.a
+silly_things: libstb_image.a
 silly_things: /usr/lib/libGLX.so
 silly_things: /usr/lib/libOpenGL.so
 silly_things: /usr/lib/libXrandr.so

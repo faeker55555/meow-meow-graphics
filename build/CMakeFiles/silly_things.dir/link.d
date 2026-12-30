@@ -4,6 +4,7 @@ silly_things: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o \
   CMakeFiles/silly_things.dir/main.cpp.o \
   third_party/minifb/libminifb.a \
+  libstb_image.a \
   /usr/lib/libGLX.so \
   /usr/lib/libOpenGL.so \
   /usr/lib/libXrandr.so \
@@ -60,6 +61,8 @@ silly_things: \
 CMakeFiles/silly_things.dir/main.cpp.o:
 
 third_party/minifb/libminifb.a:
+
+libstb_image.a:
 
 /usr/lib/libGLX.so:
 

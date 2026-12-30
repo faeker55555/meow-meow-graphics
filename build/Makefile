@@ -162,6 +162,19 @@ depend:
 .PHONY : depend
 
 #=============================================================================
+# Target rules for targets named stb_image
+
+# Build rule for target.
+stb_image: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 stb_image
+.PHONY : stb_image
+
+# fast build rule for target.
+stb_image/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stb_image.dir/build.make CMakeFiles/stb_image.dir/build
+.PHONY : stb_image/fast
+
+#=============================================================================
 # Target rules for targets named silly_things
 
 # Build rule for target.
@@ -367,6 +380,30 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/silly_things.dir/build.make CMakeFiles/silly_things.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+third_party/stb/stb_image_impl.o: third_party/stb/stb_image_impl.cpp.o
+.PHONY : third_party/stb/stb_image_impl.o
+
+# target to build an object file
+third_party/stb/stb_image_impl.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stb_image.dir/build.make CMakeFiles/stb_image.dir/third_party/stb/stb_image_impl.cpp.o
+.PHONY : third_party/stb/stb_image_impl.cpp.o
+
+third_party/stb/stb_image_impl.i: third_party/stb/stb_image_impl.cpp.i
+.PHONY : third_party/stb/stb_image_impl.i
+
+# target to preprocess a source file
+third_party/stb/stb_image_impl.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stb_image.dir/build.make CMakeFiles/stb_image.dir/third_party/stb/stb_image_impl.cpp.i
+.PHONY : third_party/stb/stb_image_impl.cpp.i
+
+third_party/stb/stb_image_impl.s: third_party/stb/stb_image_impl.cpp.s
+.PHONY : third_party/stb/stb_image_impl.s
+
+# target to generate assembly for a file
+third_party/stb/stb_image_impl.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stb_image.dir/build.make CMakeFiles/stb_image.dir/third_party/stb/stb_image_impl.cpp.s
+.PHONY : third_party/stb/stb_image_impl.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -391,11 +428,15 @@ help:
 	@echo "... multiple_windows"
 	@echo "... noise"
 	@echo "... silly_things"
+	@echo "... stb_image"
 	@echo "... timer"
 	@echo "... window_events_test"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... third_party/stb/stb_image_impl.o"
+	@echo "... third_party/stb/stb_image_impl.i"
+	@echo "... third_party/stb/stb_image_impl.s"
 .PHONY : help
 
 

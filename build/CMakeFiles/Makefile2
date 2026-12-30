@@ -63,11 +63,13 @@ CMAKE_BINARY_DIR = /home/artem/silly_stuff/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
+all: CMakeFiles/stb_image.dir/all
 all: CMakeFiles/silly_things.dir/all
 all: third_party/minifb/all
 .PHONY : all
 
 # The main recursive "codegen" target.
+codegen: CMakeFiles/stb_image.dir/codegen
 codegen: CMakeFiles/silly_things.dir/codegen
 codegen: third_party/minifb/codegen
 .PHONY : codegen
@@ -77,6 +79,7 @@ preinstall: third_party/minifb/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
+clean: CMakeFiles/stb_image.dir/clean
 clean: CMakeFiles/silly_things.dir/clean
 clean: third_party/minifb/clean
 .PHONY : clean
@@ -156,9 +159,42 @@ third_party/minifb/tests/clean: third_party/minifb/tests/CMakeFiles/window_event
 .PHONY : third_party/minifb/tests/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/stb_image.dir
+
+# All Build rule for target.
+CMakeFiles/stb_image.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stb_image.dir/build.make CMakeFiles/stb_image.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stb_image.dir/build.make CMakeFiles/stb_image.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=37,38 "Built target stb_image"
+.PHONY : CMakeFiles/stb_image.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/stb_image.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/artem/silly_stuff/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/stb_image.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/artem/silly_stuff/build/CMakeFiles 0
+.PHONY : CMakeFiles/stb_image.dir/rule
+
+# Convenience name for target.
+stb_image: CMakeFiles/stb_image.dir/rule
+.PHONY : stb_image
+
+# codegen rule for target.
+CMakeFiles/stb_image.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stb_image.dir/build.make CMakeFiles/stb_image.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=37,38 "Finished codegen for target stb_image"
+.PHONY : CMakeFiles/stb_image.dir/codegen
+
+# clean rule for target.
+CMakeFiles/stb_image.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stb_image.dir/build.make CMakeFiles/stb_image.dir/clean
+.PHONY : CMakeFiles/stb_image.dir/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/silly_things.dir
 
 # All Build rule for target.
+CMakeFiles/silly_things.dir/all: CMakeFiles/stb_image.dir/all
 CMakeFiles/silly_things.dir/all: third_party/minifb/CMakeFiles/minifb.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/silly_things.dir/build.make CMakeFiles/silly_things.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/silly_things.dir/build.make CMakeFiles/silly_things.dir/build
@@ -167,7 +203,7 @@ CMakeFiles/silly_things.dir/all: third_party/minifb/CMakeFiles/minifb.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/silly_things.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/artem/silly_stuff/build/CMakeFiles 16
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/artem/silly_stuff/build/CMakeFiles 18
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/silly_things.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/artem/silly_stuff/build/CMakeFiles 0
 .PHONY : CMakeFiles/silly_things.dir/rule
@@ -386,7 +422,7 @@ third_party/minifb/CMakeFiles/multiple_windows.dir/clean:
 third_party/minifb/CMakeFiles/timer.dir/all: third_party/minifb/CMakeFiles/minifb.dir/all
 	$(MAKE) $(MAKESILENT) -f third_party/minifb/CMakeFiles/timer.dir/build.make third_party/minifb/CMakeFiles/timer.dir/depend
 	$(MAKE) $(MAKESILENT) -f third_party/minifb/CMakeFiles/timer.dir/build.make third_party/minifb/CMakeFiles/timer.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=37,38 "Built target timer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=39,40 "Built target timer"
 .PHONY : third_party/minifb/CMakeFiles/timer.dir/all
 
 # Build rule for subdir invocation for target.
@@ -403,7 +439,7 @@ timer: third_party/minifb/CMakeFiles/timer.dir/rule
 # codegen rule for target.
 third_party/minifb/CMakeFiles/timer.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f third_party/minifb/CMakeFiles/timer.dir/build.make third_party/minifb/CMakeFiles/timer.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=37,38 "Finished codegen for target timer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=39,40 "Finished codegen for target timer"
 .PHONY : third_party/minifb/CMakeFiles/timer.dir/codegen
 
 # clean rule for target.
@@ -578,7 +614,7 @@ third_party/minifb/tests/CMakeFiles/keyboard_events_test.dir/clean:
 third_party/minifb/tests/CMakeFiles/window_events_test.dir/all: third_party/minifb/CMakeFiles/minifb.dir/all
 	$(MAKE) $(MAKESILENT) -f third_party/minifb/tests/CMakeFiles/window_events_test.dir/build.make third_party/minifb/tests/CMakeFiles/window_events_test.dir/depend
 	$(MAKE) $(MAKESILENT) -f third_party/minifb/tests/CMakeFiles/window_events_test.dir/build.make third_party/minifb/tests/CMakeFiles/window_events_test.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=39,40 "Built target window_events_test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=41,42 "Built target window_events_test"
 .PHONY : third_party/minifb/tests/CMakeFiles/window_events_test.dir/all
 
 # Build rule for subdir invocation for target.
@@ -595,7 +631,7 @@ window_events_test: third_party/minifb/tests/CMakeFiles/window_events_test.dir/r
 # codegen rule for target.
 third_party/minifb/tests/CMakeFiles/window_events_test.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f third_party/minifb/tests/CMakeFiles/window_events_test.dir/build.make third_party/minifb/tests/CMakeFiles/window_events_test.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=39,40 "Finished codegen for target window_events_test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/artem/silly_stuff/build/CMakeFiles --progress-num=41,42 "Finished codegen for target window_events_test"
 .PHONY : third_party/minifb/tests/CMakeFiles/window_events_test.dir/codegen
 
 # clean rule for target.

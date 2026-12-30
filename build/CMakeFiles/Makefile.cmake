@@ -81,6 +81,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
+  "CMakeFiles/stb_image.dir/DependInfo.cmake"
   "CMakeFiles/silly_things.dir/DependInfo.cmake"
   "third_party/minifb/CMakeFiles/minifb.dir/DependInfo.cmake"
   "third_party/minifb/CMakeFiles/minifb_version_info.dir/DependInfo.cmake"

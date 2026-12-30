@@ -1,3 +1,4 @@
+/home/artem/silly_stuff/build/CMakeFiles/stb_image.dir
 /home/artem/silly_stuff/build/CMakeFiles/silly_things.dir
 /home/artem/silly_stuff/build/CMakeFiles/edit_cache.dir
 /home/artem/silly_stuff/build/CMakeFiles/rebuild_cache.dir
